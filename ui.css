@@ -1,0 +1,162 @@
+/* إعدادات أساسية */
+body {
+    font-family: 'Tajawal', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+.main-header {
+    background-color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+.cart-button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: relative;
+}
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+}
+.content {
+    padding: 2rem;
+}
+
+/* --- تصميم نافذة سلة المشتريات (Modal) --- */
+
+/* الخلفية المظلمة */
+.modal {
+    display: none; /* مخفية بشكل افتراضي */
+    position: fixed; /* تبقى في مكانها حتى عند التمرير */
+    z-index: 1000; /* تضمن أنها فوق كل شيء آخر */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* تمكين التمرير إذا كان المحتوى طويلاً */
+    background-color: rgba(0, 0, 0, 0.6); /* لون أسود شبه شفاف */
+}
+
+/* صندوق المحتوى الرئيسي للنافذة */
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* 15% من الأعلى والأسفل، وتوسيط أفقي */
+    border-radius: 8px;
+    width: 80%;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: slide-down 0.4s ease-out;
+}
+
+/* رأس النافذة */
+.modal-header {
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+.close-button {
+    color: #aaa;
+    font-size: 2rem;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.close-button:hover,
+.close-button:focus {
+    color: #000;
+}
+
+/* جسم النافذة (قائمة المنتجات) */
+.modal-body {
+    padding: 1.5rem;
+}
+.cart-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+}
+.cart-item:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+.cart-item img {
+    border-radius: 5px;
+    margin-left: 1rem;
+}
+.item-details {
+    flex-grow: 1; /* يجعل هذا العنصر يأخذ المساحة المتبقية */
+}
+.item-details p {
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+.item-price {
+    font-weight: bold;
+}
+
+/* تذييل النافذة */
+.modal-footer {
+    padding: 1rem 1.5rem;
+    border-top: 1px solid #ddd;
+    text-align: left;
+}
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+.checkout-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    width: 100%;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.checkout-btn:hover {
+    background-color: #218838;
+}
+
+/* حركة ظهور النافذة */
+@keyframes slide-down {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+}
+.hot .a .h1 {
+    
+    color: black;
+    font-size: 1.5rem;
+    margin-left: 1rem;
+
+}

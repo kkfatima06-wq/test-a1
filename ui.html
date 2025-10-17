@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة المشتريات</title>
+    <link rel="stylesheet" href="ui.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="hot">
+        <a href="uui.html"><h1>متجر الإلكترونيات</h1></a>
+      </div> 
+        <button id="open-cart-btn" class="cart-button">
+            <i class="fa fa-shopping-cart"></i>
+            <span class="cart-count">2</span>
+        </button>
+    </header>
+
+    <main class="content">
+        <h2>منتجاتنا</h2>
+        <p>هنا تضع باقي محتوى موقعك...</p>
+    </main>
+
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>سلة مشترياتك</h2>
+                <button id="close-cart-btn" class="close-button">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <img src="https://via.placeholder.com/80" alt="صورة متحكم">
+                        <div class="item-details">
+                            <p>متحكم Arduino Uno R3</p>
+                            <small>الكمية: 1</small>
+                        </div>
+                        <div class="item-price">95.00 د.ل</div>
+                    </div>
+                    <div class="cart-item">
+                        <img src="https://via.placeholder.com/80" alt="صورة حساس">
+                        <div class="item-details">
+                            <p>حساس حرارة ورطوبة DHT11</p>
+                            <small>الكمية: 2</small>
+                        </div>
+                        <div class="item-price">31.00 د.ل</div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    <strong>الإجمالي:</strong>
+                    <span>126.00 د.ل</span>
+                </div>
+                <button class="checkout-btn">إتمام عملية الشراء</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
